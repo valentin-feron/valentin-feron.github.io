@@ -29,7 +29,7 @@
 
 <main id="main" class="wrap">
   <h1>Política de privacidad de Boom &amp; Banner</h1>
-  <p class="meta">Última actualización: <time datetime="2026-11-29">29 de noviembre de 2026</time></p>
+  <p class="meta">Última actualización: <time datetime="2026-12-04">4 de diciembre de 2026</time></p>
 
   <p>Esta política explica qué datos utiliza el juego para Android Boom &amp; Banner (nombre de paquete <code>com.valoneit.boomandbanner</code>), para qué los utiliza y qué opciones tienes.</p>
 
@@ -40,7 +40,7 @@
       <li>Los únicos anuncios son anuncios con recompensa que tú decides ver. Cuando la ley lo exige, se te pide antes tu consentimiento. Aunque no veas ningún anuncio, el SDK publicitario de Google recoge automáticamente algunos datos, como tu dirección IP (que da una ubicación aproximada), identificadores del dispositivo y tu uso del juego, y los comparte con Google.</li>
       <li>Google Play gestiona los pagos. Nunca vemos tus datos de pago.</li>
       <li>Para equilibrar el juego, recogemos nosotros mismos datos de juego e informes técnicos de errores, pero solo si aceptas: el juego te lo pregunta una vez. Se envían con un identificador aleatorio, sin tu nombre ni ninguna cuenta, y se almacenan en la Unión Europea durante 12 meses. Puedes cambiar de opinión y eliminar los datos en los Ajustes del juego.</li>
-      <li>Ningún SDK de analítica ni de informes de errores. No vendemos tus datos ni los compartimos con nadie más. Todos los datos se cifran durante su transmisión.</li>
+      <li>Ningún SDK de analítica ni de informes de errores. No vendemos tus datos ni los compartimos con nadie más. Todos los datos se cifran durante su transmisión. Los mundos nuevos se descargan de nuestro servidor cuando llegas a ellos, y estas descargas no envían nada sobre ti.</li>
     </ul>
   </div>
 
@@ -169,10 +169,11 @@
     <h2>8. Lo que el juego no hace</h2>
     <ul>
       <li>No tiene cuenta propia, y los únicos datos que envía a Valone IT son los datos de juego descritos en la <a href="#gameplay-data">sección 7</a>.</li>
+      <li>Cuando llegas a un mundo nuevo, el juego descarga las imágenes y la música de sus fases desde nuestro servidor en Cloudflare: por wifi, o con datos móviles solo después de preguntarte. La descarga no lleva ningún identificador ni ningún dato sobre ti. Cloudflare trata tu dirección IP para entregar los archivos, como cualquier proveedor de alojamiento web, y no guardamos ningún registro de quién los descarga.</li>
       <li>No contiene ningún SDK de analítica ni de informes de errores, ni más SDK que los cuatro SDK de Google mencionados. El juego está hecho con Kivy (Python), que no envía telemetría.</li>
       <li>Solicita los permisos de Android siguientes, la mayoría añadidos por los SDK de Google. El juego en sí no usa ninguno para acceder a datos personales: no accede a tus contactos, fotos, archivos, ubicación, cámara ni micrófono.
         <ul>
-          <li><code>INTERNET</code> y <code>ACCESS_NETWORK_STATE</code>: anuncios, Play Juegos, compras y datos de juego, y comprobación de la conexión;</li>
+          <li><code>INTERNET</code> y <code>ACCESS_NETWORK_STATE</code>: anuncios, Play Juegos, compras, datos de juego y descarga de mundos nuevos; comprobación de la conexión y de si usas datos móviles, para que el juego pregunte antes de descargar un mundo con ellos;</li>
           <li><code>VIBRATE</code>: respuesta háptica (vibración);</li>
           <li><code>POST_NOTIFICATIONS</code>: los recordatorios del juego (recompensas pasivas llenas, energía llena, recompensa diaria), programados en el propio teléfono y solo si los permites; puedes desactivarlos en los Ajustes del juego o del teléfono;</li>
           <li><code>RECEIVE_BOOT_COMPLETED</code>: volver a programar esos recordatorios cuando el teléfono se reinicia;</li>
@@ -182,7 +183,7 @@
           <li><code>WAKE_LOCK</code> y <code>FOREGROUND_SERVICE</code>: añadidos por los SDK de Google para sus tareas en segundo plano.</li>
         </ul>
       </li>
-      <li>No vendemos tus datos ni los compartimos con nadie más que los servicios de Google descritos en esta política y Cloudflare, que aloja los datos de juego para nosotros.</li>
+      <li>No vendemos tus datos ni los compartimos con nadie más que los servicios de Google descritos en esta política y Cloudflare, que aloja los datos de juego y las descargas del juego para nosotros.</li>
     </ul>
   </section>
 
@@ -235,7 +236,7 @@
 
   <section id="transfers">
     <h2>14. Transferencias fuera de la Unión Europea</h2>
-    <p>Almacenamos los datos de juego únicamente en la Unión Europea. Cloudflare, Inc., que los aloja para nosotros, es una empresa estadounidense y puede tratar las solicitudes en servidores situados fuera de la Unión Europea antes de que se almacenen los datos. Su <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">acuerdo de tratamiento de datos</a> (en inglés) ampara esas posibles transferencias con el Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de la Comisión Europea. Valone IT no transfiere tus datos a ningún otro lugar. Google puede tratar los datos recogidos por sus servicios en servidores situados fuera de la Unión Europea, incluidos los Estados Unidos. La <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad</a> de Google describe las garantías que aplica a estas transferencias.</p>
+    <p>Almacenamos los datos de juego únicamente en la Unión Europea. Cloudflare, Inc., que los aloja para nosotros, es una empresa estadounidense y puede tratar las solicitudes en servidores situados fuera de la Unión Europea antes de que se almacenen los datos. Su <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">acuerdo de tratamiento de datos</a> (en inglés) ampara esas posibles transferencias con el Marco de Privacidad de Datos UE-EE. UU. y las cláusulas contractuales tipo de la Comisión Europea. Valone IT no transfiere tus datos a ningún otro lugar. Google puede tratar los datos recogidos por sus servicios en servidores situados fuera de la Unión Europea, incluidos los Estados Unidos. La <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad</a> de Google describe las garantías que aplica a estas transferencias. Las descargas del juego (consulta la <a href="#not-collected">sección 8</a>) las entrega Cloudflare desde servidores cercanos a ti, que pueden estar fuera de la Unión Europea. Solo implican tu dirección IP, como cualquier solicitud web.</p>
   </section>
 
   <section id="changes">

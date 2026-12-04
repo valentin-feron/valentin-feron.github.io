@@ -29,7 +29,7 @@
 
 <main id="main" class="wrap">
   <h1>Boom &amp; Banner privacy policy</h1>
-  <p class="meta">Last updated: <time datetime="2026-11-29">29 November 2026</time></p>
+  <p class="meta">Last updated: <time datetime="2026-12-04">4 December 2026</time></p>
 
   <p>This policy explains what data the Android game Boom &amp; Banner (package name <code>com.valoneit.boomandbanner</code>) uses, why it uses it, and what choices you have.</p>
 
@@ -40,7 +40,7 @@
       <li>The only ads are rewarded ads that you choose to watch. Where the law requires it, you are asked for consent first. Google’s ads SDK automatically collects some data, such as your IP address (which gives an approximate location), device identifiers and how you use the game, and shares it with Google, even if you watch no ad.</li>
       <li>Google Play handles payments. We never see your payment details.</li>
       <li>To balance the game, we collect gameplay data and crash traces ourselves, but only if you agree: the game asks you once. They are sent under a random identifier, without your name or any account, and stored in the European Union for 12 months. You can change your mind and delete the data in the game’s Settings.</li>
-      <li>No analytics or crash-reporting SDK. We do not sell your data or share it with anyone else. All data is encrypted in transit.</li>
+      <li>No analytics or crash-reporting SDK. We do not sell your data or share it with anyone else. All data is encrypted in transit. New worlds are downloaded from our server when you reach them, and these downloads send nothing about you.</li>
     </ul>
   </div>
 
@@ -169,10 +169,11 @@
     <h2>8. What the game does not do</h2>
     <ul>
       <li>It has no account of its own, and the only data it sends to Valone IT is the gameplay data described in <a href="#gameplay-data">section 7</a>.</li>
+      <li>When you reach a new world, the game downloads the pictures and music of its stages from our server on Cloudflare: on Wi-Fi, or on mobile data only after asking you. The download carries no identifier and no data about you. Cloudflare processes your IP address to deliver the files, as any web host does, and we keep no record of who downloads them.</li>
       <li>It contains no analytics or crash-reporting SDK, and no SDKs other than the four Google SDKs above. The game is built with Kivy (Python), which sends no telemetry.</li>
       <li>It requests the Android permissions below. Google’s SDKs add most of them. The game itself uses none of them to access personal data: it does not access your contacts, photos, files, location, camera or microphone.
         <ul>
-          <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: ads, Play Games, purchases and gameplay data, and checking the connection;</li>
+          <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: ads, Play Games, purchases, gameplay data and downloading new worlds; checking the connection, and whether you are on mobile data, so that the game asks before downloading a world on it;</li>
           <li><code>VIBRATE</code>: haptic feedback;</li>
           <li><code>POST_NOTIFICATIONS</code>: the game’s reminders (idle rewards full, energy full, the daily reward), set on your phone itself, only if you allow them (you can turn them off in the game’s Settings or in your phone’s settings);</li>
           <li><code>RECEIVE_BOOT_COMPLETED</code>: setting those reminders again after your phone restarts;</li>
@@ -182,7 +183,7 @@
           <li><code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code>: added by Google’s SDKs for their background work.</li>
         </ul>
       </li>
-      <li>We do not sell your data, and we do not share it with anyone other than the Google services described above and Cloudflare, which hosts the gameplay data for us.</li>
+      <li>We do not sell your data, and we do not share it with anyone other than the Google services described above and Cloudflare, which hosts the gameplay data and the game’s downloads for us.</li>
     </ul>
   </section>
 
@@ -235,7 +236,7 @@
 
   <section id="transfers">
     <h2>14. Transfers outside the EU</h2>
-    <p>We store gameplay data in the European Union only. Cloudflare, Inc., which hosts it for us, is a US company and may handle requests on servers outside the European Union before the data is stored. Cloudflare’s <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">data processing addendum</a> covers any such transfer with the EU–US Data Privacy Framework and the European Commission’s standard contractual clauses. Valone IT does not transfer your data anywhere else. Google may process data collected by its services on servers outside the European Union, including in the United States. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> describes the safeguards it uses for these transfers.</p>
+    <p>We store gameplay data in the European Union only. Cloudflare, Inc., which hosts it for us, is a US company and may handle requests on servers outside the European Union before the data is stored. Cloudflare’s <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">data processing addendum</a> covers any such transfer with the EU–US Data Privacy Framework and the European Commission’s standard contractual clauses. Valone IT does not transfer your data anywhere else. Google may process data collected by its services on servers outside the European Union, including in the United States. Google’s <a href="https://policies.google.com/privacy">Privacy Policy</a> describes the safeguards it uses for these transfers. The game’s downloads (see <a href="#not-collected">section 8</a>) are delivered by Cloudflare from servers near you, which may be outside the European Union. They involve only your IP address, as any web request does.</p>
   </section>
 
   <section id="changes">

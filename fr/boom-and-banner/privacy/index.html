@@ -29,7 +29,7 @@
 
 <main id="main" class="wrap">
   <h1>Politique de confidentialité de Boom &amp; Banner</h1>
-  <p class="meta">Dernière mise à jour : <time datetime="2026-11-29">29 novembre 2026</time></p>
+  <p class="meta">Dernière mise à jour : <time datetime="2026-12-04">4 décembre 2026</time></p>
 
   <p>Cette politique explique quelles données le jeu Android Boom &amp; Banner (nom de package <code>com.valoneit.boomandbanner</code>) utilise, pourquoi, et quels choix vous avez.</p>
 
@@ -40,7 +40,7 @@
       <li>Les seules publicités sont des publicités avec récompense, que vous choisissez de regarder. Lorsque la loi l’exige, votre consentement vous est demandé au préalable. Même si vous ne regardez aucune publicité, le SDK publicitaire de Google collecte automatiquement certaines données, comme votre adresse IP (qui donne une position approximative), des identifiants de votre appareil et votre utilisation du jeu, et les partage avec Google.</li>
       <li>Google Play gère les paiements. Nous ne voyons jamais vos informations de paiement.</li>
       <li>Pour équilibrer le jeu, nous collectons nous-mêmes des données de jeu et des traces de plantage, mais seulement si vous l’acceptez : le jeu vous pose la question une fois. Elles sont envoyées sous un identifiant aléatoire, sans votre nom ni aucun compte, et stockées dans l’Union européenne pendant 12 mois. Vous pouvez changer d’avis et supprimer les données dans les Réglages du jeu.</li>
-      <li>Aucun SDK de mesure d’audience ou de rapport de plantage. Nous ne vendons pas vos données et ne les partageons avec personne d’autre. Toutes les données sont chiffrées pendant leur transmission.</li>
+      <li>Aucun SDK de mesure d’audience ou de rapport de plantage. Nous ne vendons pas vos données et ne les partageons avec personne d’autre. Toutes les données sont chiffrées pendant leur transmission. Les nouveaux mondes sont téléchargés depuis notre serveur quand vous les atteignez, et ces téléchargements n’envoient rien sur vous.</li>
     </ul>
   </div>
 
@@ -169,10 +169,11 @@
     <h2>8. Ce que le jeu ne fait pas</h2>
     <ul>
       <li>Il n’a pas de compte propre, et n’envoie à Valone IT que les données de jeu décrites à la <a href="#gameplay-data">section 7</a>.</li>
+      <li>Quand vous atteignez un nouveau monde, le jeu télécharge les images et la musique de ses missions depuis notre serveur chez Cloudflare : en Wi-Fi, ou en données mobiles seulement après vous l’avoir demandé. Le téléchargement ne contient aucun identifiant ni aucune donnée sur vous. Cloudflare traite votre adresse IP pour livrer les fichiers, comme tout hébergeur web, et nous ne gardons aucune trace de qui les télécharge.</li>
       <li>Il ne contient ni SDK de mesure d’audience, ni SDK de rapport de plantage, ni aucun autre SDK que les quatre SDK Google ci-dessus. Le jeu est développé avec Kivy (Python), qui n’envoie aucune télémétrie.</li>
       <li>Il demande les autorisations Android ci-dessous, dont la plupart sont ajoutées par les SDK de Google. Le jeu lui-même n’en utilise aucune pour accéder à des données personnelles : il n’accède ni à vos contacts, ni à vos photos, ni à vos fichiers, ni à votre position, ni à l’appareil photo, ni au micro.
         <ul>
-          <li><code>INTERNET</code> et <code>ACCESS_NETWORK_STATE</code> : publicités, Play Jeux, achats et données de jeu, et vérification de la connexion ;</li>
+          <li><code>INTERNET</code> et <code>ACCESS_NETWORK_STATE</code> : publicités, Play Jeux, achats, données de jeu et téléchargement des nouveaux mondes ; vérification de la connexion, et de l’usage des données mobiles, pour que le jeu demande avant d’y télécharger un monde ;</li>
           <li><code>VIBRATE</code> : retour haptique (vibrations) ;</li>
           <li><code>POST_NOTIFICATIONS</code> : les rappels du jeu (gains au repos pleins, énergie pleine, récompense du jour), programmés sur votre téléphone lui-même, seulement si vous les autorisez (vous pouvez les couper dans les Réglages du jeu ou dans ceux du téléphone) ;</li>
           <li><code>RECEIVE_BOOT_COMPLETED</code> : reprogrammer ces rappels après un redémarrage du téléphone ;</li>
@@ -182,7 +183,7 @@
           <li><code>WAKE_LOCK</code> et <code>FOREGROUND_SERVICE</code> : ajoutées par les SDK de Google pour leurs tâches en arrière-plan.</li>
         </ul>
       </li>
-      <li>Nous ne vendons pas vos données et ne les partageons avec personne d’autre que les services Google décrits ci-dessus et Cloudflare, qui héberge les données de jeu pour nous.</li>
+      <li>Nous ne vendons pas vos données et ne les partageons avec personne d’autre que les services Google décrits ci-dessus et Cloudflare, qui héberge les données de jeu et les téléchargements du jeu pour nous.</li>
     </ul>
   </section>
 
@@ -235,7 +236,7 @@
 
   <section id="transfers">
     <h2>14. Transferts hors de l’Union européenne</h2>
-    <p>Nous stockons les données de jeu uniquement dans l’Union européenne. Cloudflare, Inc., qui les héberge pour nous, est une société américaine et peut traiter les requêtes sur des serveurs situés hors de l’Union européenne avant le stockage des données. Son <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">accord de traitement des données</a> (en anglais) encadre ces éventuels transferts par le cadre de protection des données UE–États-Unis (Data Privacy Framework) et les clauses contractuelles types de la Commission européenne. Valone IT ne transfère vos données nulle part ailleurs. Google peut traiter les données collectées par ses services sur des serveurs situés hors de l’Union européenne, notamment aux États-Unis. Les <a href="https://policies.google.com/privacy?hl=fr">Règles de confidentialité de Google</a> décrivent les garanties appliquées à ces transferts.</p>
+    <p>Nous stockons les données de jeu uniquement dans l’Union européenne. Cloudflare, Inc., qui les héberge pour nous, est une société américaine et peut traiter les requêtes sur des serveurs situés hors de l’Union européenne avant le stockage des données. Son <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">accord de traitement des données</a> (en anglais) encadre ces éventuels transferts par le cadre de protection des données UE–États-Unis (Data Privacy Framework) et les clauses contractuelles types de la Commission européenne. Valone IT ne transfère vos données nulle part ailleurs. Google peut traiter les données collectées par ses services sur des serveurs situés hors de l’Union européenne, notamment aux États-Unis. Les <a href="https://policies.google.com/privacy?hl=fr">Règles de confidentialité de Google</a> décrivent les garanties appliquées à ces transferts. Les téléchargements du jeu (voir la <a href="#not-collected">section 8</a>) sont livrés par Cloudflare depuis des serveurs proches de vous, qui peuvent se trouver hors de l’Union européenne. Ils n’impliquent que votre adresse IP, comme toute requête web.</p>
   </section>
 
   <section id="changes">
